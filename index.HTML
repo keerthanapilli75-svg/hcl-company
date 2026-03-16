@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HCLTech - Supercharging Progress</title>
+    <style>
+        /* CSS STYLES */
+        * {
+            margin: 0;-
+.            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navbar */
+        header {
+            background: #fff;
+            padding: 10px 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1a1a1a;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #444;
+            margin: 0 15px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .contact-btn {
+            background: #222;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('americas-mkt-deal-announcement-1440x500px.avif');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 10%;
+            min-height: 500px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            max-width: 800px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .learn-btn {
+            background: #fff;
+            color: #000;
+            padding: 12px 30px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* ROI Stats Section */
+        .roi-bar {
+            background: #0056b3;
+            color: #fff;
+            padding: 40px 10%;
+        }
+
+        .roi-title {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .roi-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .roi-item {
+            border-left: 1px solid rgba(255,255,255,0.3);
+            padding-left: 20px;
+        }
+
+        .roi-item h3 { font-size: 22px; margin-bottom: 10px; }
+        .roi-item p { font-size: 13px; opacity: 0.9; }
+
+        /* Highlights */
+        .highlights {
+            padding: 60px 10%;
+        }
+
+        .highlights h2 { font-size: 32px; margin-bottom: 40px; }
+
+        .highlights-flex {
+            display: flex;
+            gap: 30px;
+        }
+
+        .main-highlight { flex: 2; }
+        .side-highlights { flex: 1; }
+
+        .highlight-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            padding: 20px;
+        }
+
+        /* Technology Engine Section */
+        .engine-section {
+            padding: 80px 10%;
+            background-color: #f4f7fa;
+            display: flex;
+            gap: 50px;
+        }
+
+        .engine-text { flex: 1; }
+        .engine-text h2 { font-size: 42px; line-height: 1.2; margin-bottom: 20px; }
+
+        .engine-cards { flex: 1; }
+        .feature-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Global Metrics */
+        .metrics-bar {
+            display: flex;
+            justify-content: space-around;
+            padding: 60px 10%;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .metric h2 { color: #0056b3; font-size: 36px; }
+
+        /* Careers Spark */
+        .spark-section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .spark-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin: 40px 0;
+        }
+
+        .spark-img {
+            height: 350px;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+            border-radius: 4px;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(to bottom, #eef2f7, #d9e2ec);
+            padding: 80px 10% 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+        }
+
+        .footer-col h4 {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: #1a2b4b;
+        }
+
+        .footer-col ul { list-style: none; }
+        .footer-col li {
+            font-size: 13px;
+            margin-bottom: 12px;
+            color: #444;
+            cursor: pointer;
+        }
+
+        .footer-col li:hover { text-decoration: underline; color: #0056b3; }
+        .footer-header { font-weight: bold; color: #000; margin-top: 20px; display: block; }
+        .sub-link { padding-left: 15px; font-size: 12px !important; color: #666 !important; border-left: 1px solid #ccc; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">HCLTech</div>
+        <nav>
+            <a href="#">What We Do ▾</a>
+            <a href="#">Industries ▾</a>
+            <a href="#">Ecosystem</a>
+            <a href="#">Who We Are ▾</a>
+            <a href="#">Resources ▾</a>
+            <a href="#">Careers</a>
+        </nav>
+        <button class="contact-btn">Contact Us →</button>
+    </header>
+
+    <section class="hero">
+        <h1>Guardian Selects HCLTech to Accelerate AI-driven Transformation Journey</h1>
+        <p>The partnership will modernize Guardian's technology operations to scale the business</p>
+        <button class="learn-btn">Learn more →</button>
+    </section>
+
+    <section class="roi-bar">
+        <div class="roi-title">AI that delivers ROI</div>
+        <div class="roi-grid">
+            <div class="roi-item">
+                <h3>45% reduction</h3>
+                <p>in app dev effort enabled by AI Force Software for a Financial services major</p>
+            </div>
+            <div class="roi-item">
+                <h3>20% IT Ops</h3>
+                <p>MTTR reduction enabled by AI Force.Ops for a Tools manufacturer</p>
+            </div>
+            <div class="roi-item">
+                <h3>~$100M</h3>
+                <p>ops costs reduction expected through AI-powered Clinical Advisor for a Healthcare major</p>
+            </div>
+            <div class="roi-item">
+                <h3>87% investigation</h3>
+                <p>time reduction through AI-enabled trade surveillance for a Financial Services major</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="highlights">
+        <h2>Latest Highlights</h2>
+        <div class="highlights-flex">
+            <div class="main-highlight">
+                <div class="highlight-card">
+                    <div style="height: 250px; background: #ccc; margin-bottom: 20px;"></div>
+                    <h3>Unlocking business value with AI</h3>
+                    <p>In an exclusive conversation with Vijay Guntur, McKinsey decodes HCLTech's differentiated positioning...</p>
+                </div>
+            </div>
+            <div class="side-highlights">
+                <div class="highlight-card">
+                    <small>Feb 4, 2026</small>
+                    <p>HCLTech to transform aviation maintenance operations for...</p>
+                </div>
+                <div class="highlight-card">
+                    <small>Jan 29, 2026</small>
+                    <p>HCLTech partners with Guardian to accelerate AI-led tech...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="engine-section">
+        <div class="engine-text">
+            <h2>Driving Your Growth: Technology is Our Engine, Innovation Our Fuel</h2>
+            <p>Whether you're building smarter products, scaling with cloud, or unlocking AI efficiencies, we meet you where you are.</p>
+        </div>
+        <div class="engine-cards">
+            <div class="feature-card">
+                <div>
+                    <strong>AI</strong><br>
+                    <small>Helping you identify and seize GenAI opportunities.</small>
+                </div>
+                <span>→</span>
+            </div>
+            <div class="feature-card">
+                <div>
+                    <strong>Cloud</strong><br>
+                    <small>CloudSMART offerings drive enterprise optimization.</small>
+                </div>
+                <span>→</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="metrics-bar">
+        <div class="metric"><h2>220+</h2><p>Delivery Centers</p></div>
+        <div class="metric"><h2>70+</h2><p>Labs</p></div>
+        <div class="metric"><h2>20K+</h2><p>Clients using our software</p></div>
+        <div class="metric"><h2>2,200+</h2><p>Patents driving innovation</p></div>
+    </section>
+
+    <section class="spark-section">
+        <h2>Find Your Spark at HCLTech</h2>
+        <div class="spark-grid">
+            <div class="spark-img" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=400');"></div>
+            <div class="spark-img" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400');"></div>
+            <div class="spark-img" style="background-image: url('https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=400');"></div>
+            <div class="spark-img" style="background-image: url('https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=400');"></div>
+        </div>
+        <button class="contact-btn" style="padding: 15px 40px;">Explore careers →</button>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>What We Do</h4>
+                <ul>
+                    <li class="footer-header">AI and Generative AI</li>
+                    <li class="sub-link">AI Force</li>
+                    <li class="sub-link">AI Foundry</li>
+                    <li class="sub-link">AI Labs</li>
+                    <li class="footer-header">Applications</li>
+                    <li class="sub-link">Advisory and Consulting</li>
+                    <li>Cybersecurity</li>
+                    <li>Digital Workplace</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Industries</h4>
+                <ul>
+                    <li>Aerospace and Defense</li>
+                    <li>Automotive</li>
+                    <li class="footer-header">Financial Services</li>
+                    <li class="sub-link">Banking</li>
+                    <li class="sub-link">Fintech</li>
+                    <li>High Tech</li>
+                    <li>Manufacturing</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Who We Are</h4>
+                <ul>
+                    <li>About Us</li>
+                    <li>Annual Report 2025</li>
+                    <li>Leadership</li>
+                    <li>Newsroom</li>
+                    <li class="footer-header">Resources</li>
+                    <li class="sub-link">Trends and Insights</li>
+                    <li class="sub-link">Case Studies</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Careers</h4>
+                <ul>
+                    <li>Careers Overview</li>
+                    <li>Meet our people</li>
+                    <li>Explore job opportunities</li>
+                    <li class="footer-header">Global Presence</li>
+                    <li class="sub-link">Americas</li>
+                    <li class="sub-link">EMEA</li>
+                    <li class="sub-link">APAC</li>
+                </ul>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 50px; border-top: 1px solid #ccc; padding-top: 20px; font-size: 12px; color: #777;">
+            © 2026 HCLTech | Supercharging Progress
+        </div>
+    </footer>
+
+</body>
+</html>
